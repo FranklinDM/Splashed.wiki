@@ -6,8 +6,46 @@ Adds a splash screen to Pale Moon, Thunderbird, and maybe SeaMonkey in the futur
 - Button to browse locally for splash image and/or startup sound
 - Auto splash image size detection and padding refactoring 
 
-### Download:
-[Pale Moon Add-ons site](http://addons.palemoon.org/addon/splashed/) or at the [repository](https://github.com/FranklinDM/Splashed/releases).
+### Download
+[Pale Moon Add-ons site](http://addons.palemoon.org/addon/splashed/) or in the [releases section of this repository](https://github.com/FranklinDM/Splashed/releases).
 
-### A few notes:
+### A few notes
 To make the background of the splash transparent you must go to the add-on's options, under background, put "transparent" as the background.
+
+### Animations
+If you would want to make your splash screen animated (i.e. fade in/out, 3D transforms, etc), you can add this to your userChrome.css file or use the Stylish extension and create a new user style including this:
+```css
+#splashBox {
+    animation-name: splashAnimation;
+    animation-duration: 1s; /* change this to how long you want it to happen */
+}
+```
+
+and examples:
+Fold startup:
+```css
+/* This example makes the splash fold on startup*/
+@keyframes splashAnimation {
+    from {
+        transform: scaleY(0);
+    }
+    to {
+        transform: scaleY(1);
+    }
+}
+```
+
+Fade in:
+```css
+/* This example makes the splash fold on startup*/
+@keyframes splashAnimation {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+```
+
+and many other combinations of your choice. 
