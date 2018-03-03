@@ -1,5 +1,7 @@
 ### What is Splashed?
-Adds a splash screen to Pale Moon, Thunderbird, and maybe SeaMonkey in the future. Supports sound, opacity, CSS customization, custom images, and much more. You can add {appVersion}, {buildID} and {userAgent} to the loading text and it will be filled in for you. It is a fork of the discontinued Splash! add-on for Firefox.
+Adds a splash screen to Pale Moon, Thunderbird, and maybe SeaMonkey in the future. Supports sound, opacity, CSS customization, custom images, and much more. You can add {appVersion}, {buildID} and {userAgent} to the loading text and it will be filled in for you.
+
+It is a fork of the discontinued Splash! add-on for Firefox.
 
 ### Features
 - Option to close Splash screen immediately after browser window opens
