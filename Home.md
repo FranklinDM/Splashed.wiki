@@ -21,7 +21,8 @@ If you would want to make your splash screen animated (i.e. fade in/out, 3D tran
 }
 ```
 
-and examples:
+and any of these examples:
+
 Fold startup:
 ```css
 /* This example makes the splash fold on startup*/
@@ -34,6 +35,7 @@ Fold startup:
     }
 }
 ```
+
 
 Fade in:
 ```css
@@ -48,4 +50,4 @@ Fade in:
 }
 ```
 
-and many other combinations of your choice. 
+Just modify the contents of from {} and to {} with your own CSS properties.
